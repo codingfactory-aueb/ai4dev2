@@ -1,0 +1,20 @@
+search.py · Εβδομάδα 6
+========================================
+
+ΤΙ ΚΑΝΕΙ
+Διάλεξη 12: αναζήτηση με νόημα στη vector database. Τρέξτε πρώτα το build_index.py.
+Αναζήτηση στη βάση (--k, --category)
+
+ΠΩΣ ΤΟ ΤΡΕΧΕΤΕ
+Στο PyCharm, project week06 (File → Recent Projects → week06) → Terminal (Alt+F12).
+Η γραμμή ξεκινά με (.venv): το PyCharm ενεργοποιεί μόνο του το περιβάλλον της εβδομάδας.
+Το στήσιμο του project (μία φορά): README, ενότητα 2.
+
+Μετά:
+  python search.py "Η καφετιέρα βγάζει καπνούς"
+  python search.py "πότε φτάνει το δέμα" --k 5
+  python search.py "ζεστός καφές" --category συσκευές
+  python search.py                         (ρωτά συνέχεια, «τέλος» για έξοδο)
+
+ΤΙ ΧΡΕΙΑΖΕΤΑΙ
+- Το Ollama ανοιχτό, για τοπικά μοντέλα ή embeddings (ollama list για έλεγχο).

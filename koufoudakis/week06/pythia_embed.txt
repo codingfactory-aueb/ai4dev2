@@ -1,0 +1,19 @@
+pythia_embed.py · Εβδομάδα 6
+========================================
+
+ΤΙ ΚΑΝΕΙ
+Εβδομάδα 6, διάλεξη 12: κοινές συναρτήσεις για embeddings.
+
+Το χρησιμοποιούν τα embed.py, similarity.py, keyword_vs_meaning.py, build_index.py, search.py,
+eval_search.py και map2d.py.
+Κοινές συναρτήσεις: embeddings, ομοιότητα συνημιτόνου, FAQ
+
+ΠΩΣ ΤΟ ΤΡΕΧΕΤΕ
+Στο PyCharm, project week06 (File → Recent Projects → week06) → Terminal (Alt+F12).
+Η γραμμή ξεκινά με (.venv): το PyCharm ενεργοποιεί μόνο του το περιβάλλον της εβδομάδας.
+Το στήσιμο του project (μία φορά): README, ενότητα 2.
+
+Δεν το τρέχετε μόνο του. Είναι «βιβλιοθήκη»: το χρησιμοποιούν τα build_index.py, check.py, embed.py, eval_search.py, keyword_vs_meaning.py, map2d.py, search.py, similarity.py.
+
+ΤΙ ΧΡΕΙΑΖΕΤΑΙ
+- Το Ollama ανοιχτό, για τοπικά μοντέλα ή embeddings (ollama list για έλεγχο).

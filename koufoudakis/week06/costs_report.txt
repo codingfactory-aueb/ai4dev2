@@ -1,0 +1,16 @@
+costs_report.py · Εβδομάδα 6
+========================================
+
+ΤΙ ΚΑΝΕΙ
+Διάλεξη 11: αναφορά κόστους από το costs.csv, ανά script και μοντέλο.
+
+Κάθε κλήση των scripts της εβδομάδας γράφεται στο costs.csv. Αυτό το script τα αθροίζει.
+Σύνολα κόστους από το costs.csv
+
+ΠΩΣ ΤΟ ΤΡΕΧΕΤΕ
+Στο PyCharm, project week06 (File → Recent Projects → week06) → Terminal (Alt+F12).
+Η γραμμή ξεκινά με (.venv): το PyCharm ενεργοποιεί μόνο του το περιβάλλον της εβδομάδας.
+Το στήσιμο του project (μία φορά): README, ενότητα 2.
+
+Μετά:
+  python costs_report.py

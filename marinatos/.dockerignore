@@ -1,0 +1,10 @@
+# Αρχεία που ΔΕΝ μπαίνουν στο image.
+.venv/
+__pycache__/
+*.pyc
+.git/
+.idea/
+.ruff_cache/
+.DS_Store
+# Τα μυστικά δεν μπαίνουν ποτέ μέσα στο image: τα δίνει το compose στην εκκίνηση.
+.env

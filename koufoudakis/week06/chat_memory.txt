@@ -1,0 +1,24 @@
+chat_memory.py · Εβδομάδα 6
+========================================
+
+ΤΙ ΚΑΝΕΙ
+Διάλεξη 11: η Πυθία συνομιλεί με τρεις στρατηγικές μνήμης. Δείχνει tokens και κόστος σε κάθε γύρο.
+Συνομιλία με --strategy full / window / summary, --auto, --budget
+
+ΠΩΣ ΤΟ ΤΡΕΧΕΤΕ
+Στο PyCharm, project week06 (File → Recent Projects → week06) → Terminal (Alt+F12).
+Η γραμμή ξεκινά με (.venv): το PyCharm ενεργοποιεί μόνο του το περιβάλλον της εβδομάδας.
+Το στήσιμο του project (μία φορά): README, ενότητα 2.
+
+Μετά:
+  python chat_memory.py                       (full: όλο το ιστορικό, γράφετε εσείς)
+  python chat_memory.py --auto                (οι ερωτήσεις από το conversation.txt)
+  python chat_memory.py --auto --strategy window
+  python chat_memory.py --auto --strategy summary
+  python chat_memory.py --budget 0.01         (σταματά όταν το κόστος ξεπεράσει το όριο)
+  python chat_memory.py --local               (τοπικό μοντέλο)
+  Γράψτε «τέλος» για έξοδο.
+
+ΤΙ ΧΡΕΙΑΖΕΤΑΙ
+- Κλειδί Anthropic στο αρχείο .env (C:\ai4dev\.env ή ~/ai4dev/.env). Δείτε το README, ενότητα «Κλειδιά».
+- Το Ollama ανοιχτό, για τοπικά μοντέλα ή embeddings (ollama list για έλεγχο).

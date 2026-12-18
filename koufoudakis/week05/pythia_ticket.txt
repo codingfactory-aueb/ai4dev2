@@ -1,0 +1,18 @@
+pythia_ticket.py · Εβδομάδα 5
+========================================
+
+ΤΙ ΚΑΝΕΙ
+Η «καρδιά» της εβδομάδας 5: από ελεύθερο email πελάτη σε δομημένο ticket.
+
+Το χρησιμοποιούν τα ticket.py, inbox.py, app.py, run_eval.py και test_tickets.py.
+9, 10
+
+ΠΩΣ ΤΟ ΤΡΕΧΕΤΕ
+Στο PyCharm, project week05 (File → Recent Projects → week05) → Terminal (Alt+F12).
+Η γραμμή ξεκινά με (.venv): το PyCharm ενεργοποιεί μόνο του το περιβάλλον της εβδομάδας.
+Το στήσιμο του project (μία φορά): README, ενότητα 2.
+
+Δεν το τρέχετε μόνο του. Είναι «βιβλιοθήκη»: το χρησιμοποιούν τα app.py, check.py, inbox.py, judge.py, run_eval.py, test_tickets.py, ticket.py.
+
+ΤΙ ΧΡΕΙΑΖΕΤΑΙ
+- Κλειδί Anthropic στο αρχείο .env (C:\ai4dev\.env ή ~/ai4dev/.env). Δείτε το README, ενότητα «Κλειδιά».

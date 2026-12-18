@@ -1,0 +1,18 @@
+chatbot-local.py · Εβδομάδα 1
+========================================
+
+ΤΙ ΚΑΝΕΙ
+Διάλεξη 2, διαφάνεια 28: το chatbot μιας τράπεζας σε μικρό τοπικό μοντέλο, για να το «σπάσουμε» ζωντανά.
+
+ΠΩΣ ΤΟ ΤΡΕΧΕΤΕ
+Στο PyCharm, project week01 (File → Recent Projects → week01) → Terminal (Alt+F12).
+Η γραμμή ξεκινά με (.venv): το PyCharm ενεργοποιεί μόνο του το περιβάλλον της εβδομάδας.
+Το στήσιμο του project (μία φορά): README, ενότητα 2.
+
+Μετά:
+  python chatbot-local.py          (γράψτε «τέλος» για έξοδο)
+  Χρειάζεται: Ollama ανοιχτό και  ollama pull gemma3:4b
+
+ΤΙ ΧΡΕΙΑΖΕΤΑΙ
+- Κλειδί Anthropic στο αρχείο .env (C:\ai4dev\.env ή ~/ai4dev/.env). Δείτε το README, ενότητα «Κλειδιά».
+- Το Ollama ανοιχτό, για τοπικά μοντέλα ή embeddings (ollama list για έλεγχο).

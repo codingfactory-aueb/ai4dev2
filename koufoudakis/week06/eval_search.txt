@@ -1,0 +1,21 @@
+eval_search.py · Εβδομάδα 6
+========================================
+
+ΤΙ ΚΑΝΕΙ
+Διάλεξη 12: πόσο καλά βρίσκει η αναζήτηση τη σωστή απάντηση; Σκορ, όπως στη διάλεξη 10.
+
+hit@1 = η σωστή απάντηση ήταν πρώτη. hit@3 = ήταν στις 3 πρώτες.
+hit@1 και hit@3 (--model για σύγκριση μοντέλων)
+
+ΠΩΣ ΤΟ ΤΡΕΧΕΤΕ
+Στο PyCharm, project week06 (File → Recent Projects → week06) → Terminal (Alt+F12).
+Η γραμμή ξεκινά με (.venv): το PyCharm ενεργοποιεί μόνο του το περιβάλλον της εβδομάδας.
+Το στήσιμο του project (μία φορά): README, ενότητα 2.
+
+Μετά:
+  python eval_search.py
+  python eval_search.py --model openai/text-embedding-3-small
+  python eval_search.py --model gemini/gemini-embedding-001
+
+ΤΙ ΧΡΕΙΑΖΕΤΑΙ
+- Το Ollama ανοιχτό, για τοπικά μοντέλα ή embeddings (ollama list για έλεγχο).

@@ -1,0 +1,20 @@
+build_index.py · Εβδομάδα 6
+========================================
+
+ΤΙ ΚΑΝΕΙ
+Διάλεξη 12: βάζουμε το FAQ σε vector database (Chroma), μία φορά.
+
+Τα διανύσματα αποθηκεύονται στον φάκελο db/. Το search.py τα διαβάζει από εκεί,
+χωρίς να ξαναϋπολογίζει τα embeddings του FAQ.
+Το FAQ στη βάση Chroma (φάκελος db/)
+
+ΠΩΣ ΤΟ ΤΡΕΧΕΤΕ
+Στο PyCharm, project week06 (File → Recent Projects → week06) → Terminal (Alt+F12).
+Η γραμμή ξεκινά με (.venv): το PyCharm ενεργοποιεί μόνο του το περιβάλλον της εβδομάδας.
+Το στήσιμο του project (μία φορά): README, ενότητα 2.
+
+Μετά:
+  python build_index.py
+
+ΤΙ ΧΡΕΙΑΖΕΤΑΙ
+- Το Ollama ανοιχτό, για τοπικά μοντέλα ή embeddings (ollama list για έλεγχο).

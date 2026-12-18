@@ -1,0 +1,48 @@
+# Όλη η εφαρμογή με μία εντολή:   docker compose up -d --build
+# Μόνο η βάση (και την app την τρέχεις με uv):   docker compose up -d db
+#
+# Swagger: http://localhost:8000/docs
+
+services:
+  # Η βάση: PostgreSQL 19.
+  db:
+    image: postgres:19
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      # Η βάση φτιάχνεται αυτόματα την ΠΡΩΤΗ φορά (όταν το volume είναι άδειο).
+      POSTGRES_DB: chat-tch
+    ports:
+      # Για σύνδεση από τον υπολογιστή μας (uv run, DBeaver, PyCharm...).
+      # Αν το 5432 είναι πιασμένο: POSTGRES_PORT=5433 docker compose up -d
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      # Τα δεδομένα μένουν στο volume, άρα δεν χάνονται αν σβηστεί το container.
+      # Από την έκδοση 18 και μετά το image γράφει στο /var/lib/postgresql/<έκδοση>/docker,
+      # άρα το volume μπαίνει στο /var/lib/postgresql (ΟΧΙ στο .../data όπως παλιά).
+      - pgdata:/var/lib/postgresql
+    # "Είναι έτοιμη η βάση να δεχτεί συνδέσεις;" Το χρησιμοποιεί το depends_on.
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d chat-tch"]
+      interval: 2s
+      timeout: 5s
+      retries: 15
+
+  # Η εφαρμογή μας (FastAPI), από το Dockerfile.
+  api:
+    build: .
+    # Οι ρυθμίσεις (LLM_MODEL, κλειδιά...) από το .env του project.
+    env_file: .env
+    environment:
+      # Μέσα στο Docker η βάση ΔΕΝ είναι στο "localhost" αλλά στο "db":
+      # κάθε service είναι προσβάσιμο με το όνομά του. Αυτό υπερισχύει του .env.
+      DATABASE_URL: postgresql+psycopg://postgres:postgres@db:5432/chat-tch
+    ports:
+      - "${APP_PORT:-8000}:8000"
+    # Ξεκινά μόνο όταν η βάση είναι healthy (αλλιώς τα migrations θα αποτύγχαναν).
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  pgdata:

@@ -1,0 +1,17 @@
+app.py · Εβδομάδα 5
+========================================
+
+ΤΙ ΚΑΝΕΙ
+Διάλεξη 9: η Πυθία ως API. Το ticket γίνεται endpoint του FastAPI.
+
+ΠΩΣ ΤΟ ΤΡΕΧΕΤΕ
+Στο PyCharm, project week05 (File → Recent Projects → week05) → Terminal (Alt+F12).
+Η γραμμή ξεκινά με (.venv): το PyCharm ενεργοποιεί μόνο του το περιβάλλον της εβδομάδας.
+Το στήσιμο του project (μία φορά): README, ενότητα 2.
+
+Μετά:
+  uvicorn app:app --reload
+  και στον browser: http://127.0.0.1:8000/docs
+
+ΤΙ ΧΡΕΙΑΖΕΤΑΙ
+- Κλειδί Anthropic στο αρχείο .env (C:\ai4dev\.env ή ~/ai4dev/.env). Δείτε το README, ενότητα «Κλειδιά».

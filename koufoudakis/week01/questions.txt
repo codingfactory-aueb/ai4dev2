@@ -1,0 +1,56 @@
+=== Κόψιμο internet ΜΟΝΟ σε αυτό το terminal (το Teams δεν επηρεάζεται) ===
+Windows, Command Prompt (cmd, π.χ. το terminal του PyCharm):
+set HTTPS_PROXY=http://127.0.0.1:9
+set HTTP_PROXY=http://127.0.0.1:9
+set NO_PROXY=localhost,127.0.0.1
+set LITELLM_LOCAL_MODEL_COST_MAP=True
+Windows (PowerShell, η γραμμή ξεκινά με PS):
+$env:HTTPS_PROXY="http://127.0.0.1:9"; $env:HTTP_PROXY="http://127.0.0.1:9"; $env:NO_PROXY="localhost,127.0.0.1"; $env:LITELLM_LOCAL_MODEL_COST_MAP="True"
+Mac / Linux:
+export HTTPS_PROXY=http://127.0.0.1:9 HTTP_PROXY=http://127.0.0.1:9 NO_PROXY=localhost,127.0.0.1 LITELLM_LOCAL_MODEL_COST_MAP=True
+(Για να ξαναποκτήσει internet: κλείστε το terminal και ανοίξτε νέο.)
+
+=== Διάλεξη 1 ===
+python tokens.py Θεσσαλονίκη νοημοσύνη intelligence
+python tokens.py
+python next_token.py "Το πρωί πίνω έναν"
+python next_token.py --max_tokens 3 "Το πρωί πίνω έναν"
+python next_token.py --max_tokens 3 --temperature 1.5 "Το πρωί πίνω έναν"
+python next_token.py --max_tokens 3 --temperature 0 "Το πρωί πίνω έναν"
+python chatbot.py
+Γεια, με λένε Μαρία και είμαι backend developer
+Τι δουλειά κάνω;
+messages=[history[0], {"role": "user", "content": question}]
+
+=== Διάλεξη 2 ===
+cd C:\ai4dev
+copy .env.example .env
+notepad .env
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+python check.py
+python chatbot.py
+Γεια σου
+Πώς σε λένε;
+τέλος
+set MODEL=ollama_chat/gemma3:4b
+python chatbot.py
+set MODEL=
+python live\step1.py
+python ask.py --local "Πες μου κάτι ενδιαφέρον για τον Μηχανισμό των Αντικυθήρων"
+python ask.py "Γεια σου"
+python pythia.py
+Θα περάσω το μάθημα;
+python pythia.py 1
+python pythia.py 3
+    "Κρητικός παππούς": "Είσαι παππούς από τα Σφακιά. Απαντάς μόνο με μια μαντινάδα.",
+python temperature.py
+python stream.py "Γράψε μια ιστορία 150 λέξεων για τον Τάλω"
+python stream.py --local "Γράψε μια ιστορία 150 λέξεων για τον Τάλω"
+ollama list
+ollama ps
+python ask.py --local "Εξήγησε τι είναι το API σε έναν φοιτητή φιλολογίας"
+python arena.py "Εξήγησε τη φράση «τα έκανε θάλασσα» σε έναν Ιάπωνα που μαθαίνει ελληνικά, με ένα παράδειγμα. Απάντησε σε 3 προτάσεις."
+python arena.py "Γράψε τέσσερις στίχους σε δεκαπεντασύλλαβο για έναν προγραμματιστή που ψάχνει ένα bug."
+python arena.py "Ένα τρένο φεύγει από την Αθήνα στις 10:15 και φτάνει στη Θεσσαλονίκη στις 14:40. Πόση ώρα κάνει; Αν καθυστερήσει 35 λεπτά στη Λάρισα, τι ώρα φτάνει;"

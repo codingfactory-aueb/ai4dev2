@@ -1,0 +1,18 @@
+ticket.py · Εβδομάδα 5
+========================================
+
+ΤΙ ΚΑΝΕΙ
+Διάλεξη 9: ένα email γίνεται ticket που μπορεί να διαβάσει ο κώδικας.
+
+ΠΩΣ ΤΟ ΤΡΕΧΕΤΕ
+Στο PyCharm, project week05 (File → Recent Projects → week05) → Terminal (Alt+F12).
+Η γραμμή ξεκινά με (.venv): το PyCharm ενεργοποιεί μόνο του το περιβάλλον της εβδομάδας.
+Το στήσιμο του project (μία φορά): README, ενότητα 2.
+
+Μετά:
+  python ticket.py samples/01_kathysterisi.txt
+  python ticket.py --local samples/03_kapnos.txt
+
+ΤΙ ΧΡΕΙΑΖΕΤΑΙ
+- Κλειδί Anthropic στο αρχείο .env (C:\ai4dev\.env ή ~/ai4dev/.env). Δείτε το README, ενότητα «Κλειδιά».
+- Το Ollama ανοιχτό, για τοπικά μοντέλα ή embeddings (ollama list για έλεγχο).
